@@ -1,0 +1,569 @@
+{
+  "method": "Separate stems rendered from the same placement data as the final mix: narration stem (all marin clips at their slots) and LUMA stem (bundled in-app voice files at the page-time voice log, which matched the recorded game audio by cross-correlation). Both are analysed in 10 ms windows; a window is \"speaking\" above -50.0 dBFS RMS. Also ffmpeg silencedetect (-50 dB, 0.25 s) on each stem.",
+  "windowsWithBothVoices": 0,
+  "narrationWindowsWithin0p3sOfLuma": 0,
+  "minimumGapSeconds": 1.22,
+  "narrationIntervals": [
+    [
+      0.81,
+      3.77
+    ],
+    [
+      4.02,
+      5.8
+    ],
+    [
+      6.13,
+      11.92
+    ],
+    [
+      12.52,
+      13.51
+    ],
+    [
+      13.89,
+      15.19
+    ],
+    [
+      15.5,
+      16.75
+    ],
+    [
+      28.34,
+      30.18
+    ],
+    [
+      30.67,
+      32.58
+    ],
+    [
+      33.0,
+      35.04
+    ],
+    [
+      35.69,
+      36.11
+    ],
+    [
+      36.43,
+      36.89
+    ],
+    [
+      37.27,
+      38.99
+    ],
+    [
+      39.39,
+      41.41
+    ],
+    [
+      53.38,
+      58.74
+    ],
+    [
+      59.19,
+      60.05
+    ],
+    [
+      60.38,
+      62.42
+    ],
+    [
+      62.72,
+      64.36
+    ],
+    [
+      67.45,
+      68.5
+    ],
+    [
+      68.78,
+      70.26
+    ],
+    [
+      70.83,
+      72.87
+    ],
+    [
+      73.36,
+      74.2
+    ],
+    [
+      74.76,
+      76.82
+    ],
+    [
+      77.29,
+      78.66
+    ],
+    [
+      90.28,
+      95.18
+    ],
+    [
+      95.43,
+      96.06
+    ],
+    [
+      106.28,
+      109.68
+    ],
+    [
+      110.14,
+      111.89
+    ],
+    [
+      112.43,
+      113.31
+    ],
+    [
+      113.88,
+      116.22
+    ],
+    [
+      128.81,
+      131.17
+    ],
+    [
+      131.65,
+      132.57
+    ],
+    [
+      132.86,
+      133.77
+    ],
+    [
+      134.05,
+      134.56
+    ],
+    [
+      134.81,
+      135.45
+    ],
+    [
+      135.83,
+      138.08
+    ],
+    [
+      143.19,
+      147.12
+    ],
+    [
+      147.74,
+      149.72
+    ],
+    [
+      150.19,
+      152.87
+    ],
+    [
+      153.37,
+      155.2
+    ],
+    [
+      155.74,
+      156.44
+    ],
+    [
+      156.72,
+      157.49
+    ],
+    [
+      157.88,
+      159.86
+    ]
+  ],
+  "lumaIntervals": [
+    [
+      18.26,
+      21.62
+    ],
+    [
+      21.91,
+      22.91
+    ],
+    [
+      23.35,
+      24.08
+    ],
+    [
+      24.39,
+      27.12
+    ],
+    [
+      44.64,
+      45.79
+    ],
+    [
+      46.09,
+      47.83
+    ],
+    [
+      49.19,
+      52.15
+    ],
+    [
+      83.56,
+      84.78
+    ],
+    [
+      85.1,
+      89.01
+    ],
+    [
+      99.03,
+      99.87
+    ],
+    [
+      100.29,
+      101.8
+    ],
+    [
+      102.14,
+      104.89
+    ],
+    [
+      119.26,
+      120.41
+    ],
+    [
+      120.7,
+      122.44
+    ],
+    [
+      124.57,
+      127.53
+    ]
+  ],
+  "silencedetect": {
+    "narration": [
+      [
+        0.0,
+        0.816104
+      ],
+      [
+        15.200771,
+        15.494646
+      ],
+      [
+        16.759479,
+        28.338417
+      ],
+      [
+        35.081875,
+        35.694375
+      ],
+      [
+        36.130521,
+        36.422021
+      ],
+      [
+        36.975792,
+        37.269375
+      ],
+      [
+        39.007958,
+        39.388583
+      ],
+      [
+        41.438125,
+        53.377083
+      ],
+      [
+        60.051917,
+        60.375667
+      ],
+      [
+        64.364375,
+        67.445333
+      ],
+      [
+        70.527583,
+        70.824958
+      ],
+      [
+        72.89125,
+        73.356979
+      ],
+      [
+        76.8195,
+        77.290833
+      ],
+      [
+        78.700792,
+        90.284167
+      ],
+      [
+        96.058021,
+        106.282438
+      ],
+      [
+        111.956229,
+        112.421021
+      ],
+      [
+        113.329167,
+        113.877375
+      ],
+      [
+        116.240979,
+        128.799813
+      ],
+      [
+        132.572708,
+        132.86825
+      ],
+      [
+        138.337396,
+        143.162396
+      ],
+      [
+        147.134208,
+        147.523396
+      ],
+      [
+        149.724812,
+        150.190687
+      ],
+      [
+        152.885833,
+        153.36425
+      ],
+      [
+        155.206604,
+        155.736792
+      ],
+      [
+        159.887333,
+        161.54
+      ]
+    ],
+    "luma": [
+      [
+        0.0,
+        18.252187
+      ],
+      [
+        23.093646,
+        23.351125
+      ],
+      [
+        24.110771,
+        24.388208
+      ],
+      [
+        27.134146,
+        44.644312
+      ],
+      [
+        47.883896,
+        49.187354
+      ],
+      [
+        52.150875,
+        83.559625
+      ],
+      [
+        84.774958,
+        85.039104
+      ],
+      [
+        89.021458,
+        99.033292
+      ],
+      [
+        101.888896,
+        102.139354
+      ],
+      [
+        104.903854,
+        119.257312
+      ],
+      [
+        122.496896,
+        124.569354
+      ],
+      [
+        127.532875,
+        161.54
+      ]
+    ]
+  },
+  "lumaScanOfRecordedGameAudio": {
+    "found": [
+      {
+        "cue": "build",
+        "start": 44.64,
+        "ncc": 0.995
+      },
+      {
+        "cue": "build",
+        "start": 119.25,
+        "ncc": 0.982
+      },
+      {
+        "cue": "chapter2",
+        "start": 83.55,
+        "ncc": 0.997
+      },
+      {
+        "cue": "intro",
+        "start": 18.24,
+        "ncc": 0.997
+      },
+      {
+        "cue": "length",
+        "start": 99.03,
+        "ncc": 0.985
+      },
+      {
+        "cue": "success",
+        "start": 49.18,
+        "ncc": 0.996
+      },
+      {
+        "cue": "success",
+        "start": 124.56,
+        "ncc": 0.987
+      }
+    ],
+    "unlogged": [],
+    "missing": []
+  },
+  "voicePositionsInFinalMix": [
+    {
+      "voice": "narrator",
+      "id": "n1-hook",
+      "placed": 0.8,
+      "foundInFinal": 0.805,
+      "error": 0.005,
+      "ncc": 0.988
+    },
+    {
+      "voice": "narrator",
+      "id": "n3-draw",
+      "placed": 28.331,
+      "foundInFinal": 28.336,
+      "error": 0.005,
+      "ncc": 0.992
+    },
+    {
+      "voice": "narrator",
+      "id": "n4-solid-depth",
+      "placed": 53.351,
+      "foundInFinal": 53.356,
+      "error": 0.005,
+      "ncc": 0.992
+    },
+    {
+      "voice": "narrator",
+      "id": "n6-how",
+      "placed": 67.44,
+      "foundInFinal": 67.445,
+      "error": 0.005,
+      "ncc": 0.991
+    },
+    {
+      "voice": "narrator",
+      "id": "n7-chapter2",
+      "placed": 90.277,
+      "foundInFinal": 90.282,
+      "error": 0.005,
+      "ncc": 0.993
+    },
+    {
+      "voice": "narrator",
+      "id": "n8-repair",
+      "placed": 106.264,
+      "foundInFinal": 106.269,
+      "error": 0.005,
+      "ncc": 0.992
+    },
+    {
+      "voice": "narrator",
+      "id": "n9-settings",
+      "placed": 128.794,
+      "foundInFinal": 128.799,
+      "error": 0.005,
+      "ncc": 0.991
+    },
+    {
+      "voice": "narrator",
+      "id": "n10-outro",
+      "placed": 143.14,
+      "foundInFinal": 143.145,
+      "error": 0.005,
+      "ncc": 0.988
+    },
+    {
+      "voice": "LUMA",
+      "id": "intro",
+      "placed": 18.238,
+      "foundInFinal": 18.244,
+      "error": 0.006,
+      "ncc": 0.994
+    },
+    {
+      "voice": "LUMA",
+      "id": "build",
+      "placed": 44.639,
+      "foundInFinal": 44.644,
+      "error": 0.005,
+      "ncc": 0.992
+    },
+    {
+      "voice": "LUMA",
+      "id": "success",
+      "placed": 49.182,
+      "foundInFinal": 49.188,
+      "error": 0.006,
+      "ncc": 0.993
+    },
+    {
+      "voice": "LUMA",
+      "id": "chapter2",
+      "placed": 83.55,
+      "foundInFinal": 83.555,
+      "error": 0.005,
+      "ncc": 0.994
+    },
+    {
+      "voice": "LUMA",
+      "id": "length",
+      "placed": 99.028,
+      "foundInFinal": 99.033,
+      "error": 0.005,
+      "ncc": 0.974
+    },
+    {
+      "voice": "LUMA",
+      "id": "build",
+      "placed": 119.252,
+      "foundInFinal": 119.257,
+      "error": 0.005,
+      "ncc": 0.97
+    },
+    {
+      "voice": "LUMA",
+      "id": "success",
+      "placed": 124.564,
+      "foundInFinal": 124.569,
+      "error": 0.005,
+      "ncc": 0.98
+    }
+  ],
+  "finalMix": {
+    "peakDbfs": -4.727264,
+    "truePeakDbfs": -4.7,
+    "integratedLufs": -17.3,
+    "clippedSamples": 0
+  },
+  "pass": true,
+  "captionsVsAudio": {
+    "captions": 66,
+    "wordMatchRate": 0.985,
+    "captionsBelow75pct": [],
+    "overlappingCaptions": 0,
+    "method": "OpenAI whisper-1 transcription of the final MP4 audio with word timestamps; a caption word counts when the same word is heard within 0.5 s of that caption being on screen."
+  }
+}

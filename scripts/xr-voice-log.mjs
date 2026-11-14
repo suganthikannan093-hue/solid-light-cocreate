@@ -1,0 +1,2 @@
+// Logs every start/stop of LUMA's in-app voice (Soundtrack.voicePlaying) in page time, polled every 10 ms.
+export default async function({frame}){return frame.evaluate(()=>{if(window.__voiceTimer)clearInterval(window.__voiceTimer);window.__voiceLog=[];let last=window.solidLight.audioState().voice;window.__voiceTimer=setInterval(()=>{const v=window.solidLight.audioState().voice;if(v!==last){window.__voiceLog.push({t:performance.now(),cue:v,prev:last});last=v;}},10);return {installed:true,t:performance.now(),voice:last};});}

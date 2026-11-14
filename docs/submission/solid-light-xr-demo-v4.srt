@@ -1,0 +1,263 @@
+1
+00:00:00,800 --> 00:00:02,880
+What if your AI partner couldn't just
+
+2
+00:00:02,900 --> 00:00:04,170
+do the work for you?
+
+3
+00:00:04,400 --> 00:00:05,730
+In Solid Light: Co-Create,
+
+4
+00:00:06,180 --> 00:00:08,270
+a seated, hands-first VR puzzle,
+
+5
+00:00:08,700 --> 00:00:10,640
+you and an AI named LUMA each
+
+6
+00:00:10,660 --> 00:00:12,150
+own half of one shape.
+
+7
+00:00:12,540 --> 00:00:13,730
+You draw the outline.
+
+8
+00:00:14,220 --> 00:00:15,390
+LUMA chooses the depth.
+
+9
+00:00:15,760 --> 00:00:16,950
+Neither can finish alone.
+
+10
+00:00:18,238 --> 00:00:19,828
+<font color="#ffc46b">LUMA: Hello, I am LUMA.</font>
+
+11
+00:00:19,938 --> 00:00:21,928
+<font color="#ffc46b">Your outline gives us length and height.</font>
+
+12
+00:00:22,018 --> 00:00:23,348
+<font color="#ffc46b">I will find the depth.</font>
+
+13
+00:00:23,598 --> 00:00:25,378
+<font color="#ffc46b">Pinch and hold, trace a closed loop</font>
+
+14
+00:00:25,398 --> 00:00:27,308
+<font color="#ffc46b">around the ribbon, then release.</font>
+
+15
+00:00:28,331 --> 00:00:30,341
+The opening teaches itself:
+
+16
+00:00:30,791 --> 00:00:32,721
+a gold cursor showed the gesture,
+
+17
+00:00:33,071 --> 00:00:35,281
+and LUMA just explained it out loud.
+
+18
+00:00:35,991 --> 00:00:38,401
+Pinch, hold, loop around the ribbon,
+
+19
+00:00:38,611 --> 00:00:39,181
+release.
+
+20
+00:00:39,511 --> 00:00:41,541
+No controller, no wall of text.
+
+21
+00:00:44,639 --> 00:00:46,129
+<font color="#ffc46b">LUMA: We found a safe route.</font>
+
+22
+00:00:46,339 --> 00:00:48,149
+<font color="#ffc46b">Watch our traveler cross the light.</font>
+
+23
+00:00:49,182 --> 00:00:50,352
+<font color="#ffc46b">LUMA: We made it together.</font>
+
+24
+00:00:50,582 --> 00:00:52,312
+<font color="#ffc46b">Choose Next level when you are ready.</font>
+
+25
+00:00:53,351 --> 00:00:55,761
+That amber solid is real geometry,
+
+26
+00:00:55,911 --> 00:00:57,611
+and the traveler crosses only when its
+
+27
+00:00:57,631 --> 00:00:58,901
+path truly holds.
+
+28
+00:00:59,391 --> 00:01:00,281
+Turn your head right:
+
+29
+00:01:00,611 --> 00:01:02,561
+LUMA's panel is the true side silhouette.
+
+30
+00:01:03,051 --> 00:01:04,501
+Depth you discover by looking.
+
+31
+00:01:07,440 --> 00:01:10,410
+How LUMA thinks keeps the AI honest.
+
+32
+00:01:10,980 --> 00:01:13,030
+It's a local, deterministic planner,
+
+33
+00:01:13,500 --> 00:01:15,520
+not a chatbot, and it shows how
+
+34
+00:01:15,540 --> 00:01:17,860
+many depths it tested and why it
+
+35
+00:01:17,880 --> 00:01:18,870
+chose this one.
+
+36
+00:01:24,790 --> 00:01:26,900
+<font color="#ffc46b">LUMA: First draw around the short ribbon.</font>
+
+37
+00:01:27,170 --> 00:01:28,350
+<font color="#ffc46b">Let us see how far our light</font>
+
+38
+00:01:28,370 --> 00:01:29,220
+<font color="#ffc46b">can reach.</font>
+
+39
+00:01:30,277 --> 00:01:32,677
+Chapter two turns this into a real
+
+40
+00:01:32,697 --> 00:01:33,527
+collaboration.
+
+41
+00:01:33,857 --> 00:01:35,557
+I loop around the short ribbon and
+
+42
+00:01:35,577 --> 00:01:36,267
+let go.
+
+43
+00:01:39,028 --> 00:01:40,298
+<font color="#ffc46b">LUMA: I can add depth,</font>
+
+44
+00:01:40,388 --> 00:01:42,158
+<font color="#ffc46b">but I cannot add missing length.</font>
+
+45
+00:01:42,448 --> 00:01:44,388
+<font color="#ffc46b">Extend your cyan outline across the amber</font>
+
+46
+00:01:44,408 --> 00:01:45,058
+<font color="#ffc46b">marks.</font>
+
+47
+00:01:46,264 --> 00:01:48,524
+LUMA marks the missing stretch in amber
+
+48
+00:01:48,544 --> 00:01:49,954
+and hands it back,
+
+49
+00:01:50,204 --> 00:01:52,174
+because only I can add length.
+
+50
+00:01:52,804 --> 00:01:55,404
+Same gesture: I extend my outline to
+
+51
+00:01:55,424 --> 00:01:56,374
+the far bank.
+
+52
+00:01:59,252 --> 00:02:00,742
+<font color="#ffc46b">LUMA: We found a safe route.</font>
+
+53
+00:02:00,952 --> 00:02:02,762
+<font color="#ffc46b">Watch our traveler cross the light.</font>
+
+54
+00:02:04,564 --> 00:02:05,734
+<font color="#ffc46b">LUMA: We made it together.</font>
+
+55
+00:02:05,964 --> 00:02:07,694
+<font color="#ffc46b">Choose Next level when you are ready.</font>
+
+56
+00:02:08,794 --> 00:02:11,404
+Settings stays in one comfortable view:
+
+57
+00:02:11,954 --> 00:02:13,944
+high contrast, reduced motion,
+
+58
+00:02:14,374 --> 00:02:17,074
+sound, recenter, and a Sturdy or Efficient
+
+59
+00:02:17,094 --> 00:02:18,204
+preference for LUMA.
+
+60
+00:02:23,140 --> 00:02:25,620
+Four chapters, saved progress and workshop
+
+61
+00:02:25,640 --> 00:02:27,490
+remixes bring you back.
+
+62
+00:02:28,100 --> 00:02:29,910
+Built on the Immersive Web SDK,
+
+63
+00:02:30,600 --> 00:02:32,200
+captured in its Quest 3 emulator with
+
+64
+00:02:32,220 --> 00:02:35,450
+hand input; on-headset testing is next.
+
+65
+00:02:35,800 --> 00:02:37,710
+Your outline, LUMA's depth:
+
+66
+00:02:37,980 --> 00:02:40,050
+one creation neither could make alone.

@@ -1,5 +1,5 @@
 # Narrated gameplay demo
-Primary upload: `recordings/solid-light-xr-demo-v3.mp4` (96.5 s, 14 Nov, overlap-free XR layout; v2 and the 10 Nov original are kept for reference). Canonical XR narration is `xr-narration.json`; timings in `xr-voice-timing.json` and `xr-demo-v3-timeline.json`. Voice: OpenAI marin, pinch/VR only — pinch-only language. The clip is one Incomplete Span loop: pinch a short ribbon, LUMA cannot add length, the player extends the outline, the traveler crosses. Capture is official IWER Quest 3 hand input, not a physical headset.
+Primary upload: `recordings/solid-light-xr-demo-v4.mp4` (161.5 s, 15 Nov, full product flow; narrator only in LUMA's silences). Script, timings and criterion mapping: `video-script-v4.md`; narration `xr-narration-v4.json`; verification `xr-demo-v4-verification.json`. v3 (96.5 s), v2 and the 10 Nov original are kept for reference.
 
 Supplementary four-chapter desktop capture remains `narration.json` / `voiceover-timing.json` / `solid-light-cocreate-narrated.mp4`. Voice: OpenAI marin, an AI-generated conversational voice, separate from LUMA's original game motifs.
 

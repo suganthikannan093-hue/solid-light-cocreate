@@ -1,0 +1,1 @@
+export default async function({frame}){return frame.evaluate(()=>({now:performance.now(),captureStarted:window.__xrCapture?.started??null,phase:window.solidLight.state().phase,level:window.solidLight.state().level,voice:window.solidLight.audioState().voice}));}

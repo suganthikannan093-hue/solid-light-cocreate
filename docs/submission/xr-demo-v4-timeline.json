@@ -1,0 +1,340 @@
+{
+  "pass": true,
+  "duration": 165.85870000000298,
+  "capture": {
+    "started": true,
+    "width": 780,
+    "height": 493,
+    "presenting": true,
+    "mime": "video/webm;codecs=vp8"
+  },
+  "stop": {
+    "started": 23216.19999998808,
+    "stoppedAt": 189074.89999999106,
+    "seconds": 165.85870000000298,
+    "width": 780,
+    "height": 493,
+    "bytes": 5802137,
+    "raw": "docs/submission/recordings/solid-light-xr-demo-v4-raw.webm",
+    "gameAudio": ".tmp/xr-demo-v4-game-audio.webm"
+  },
+  "clockOffsetMs": -1794684200252.5,
+  "anchors": [
+    {
+      "id": "n1-hook",
+      "anchor": 4.392
+    },
+    {
+      "id": "n3-draw",
+      "anchor": 31.923
+    },
+    {
+      "id": "n4-solid-depth",
+      "anchor": 56.943
+    },
+    {
+      "id": "n6-how",
+      "anchor": 71.032
+    },
+    {
+      "id": "n7-chapter2",
+      "anchor": 93.869
+    },
+    {
+      "id": "n8-repair",
+      "anchor": 109.856
+    },
+    {
+      "id": "n9-settings",
+      "anchor": 132.386
+    },
+    {
+      "id": "n10-outro",
+      "anchor": 146.732
+    }
+  ],
+  "lumaVoice": [
+    {
+      "cue": "intro",
+      "start": 21.87780000001192,
+      "end": 30.79330000001192
+    },
+    {
+      "cue": "build",
+      "start": 48.23690000000596,
+      "end": 51.5925
+    },
+    {
+      "cue": "success",
+      "start": 52.88590000000596,
+      "end": 55.8115
+    },
+    {
+      "cue": "chapter2",
+      "start": 87.19220000000298,
+      "end": 92.748
+    },
+    {
+      "cue": "length",
+      "start": 102.76180000001192,
+      "end": 108.61760000000893
+    },
+    {
+      "cue": "build",
+      "start": 122.89910000000894,
+      "end": 126.22490000000596
+    },
+    {
+      "cue": "success",
+      "start": 128.29780000001193,
+      "end": 131.32490000000595
+    }
+  ],
+  "rawVoiceLog": [
+    {
+      "t": 21.87780000001192,
+      "cue": "intro",
+      "prev": ""
+    },
+    {
+      "t": 30.79330000001192,
+      "cue": "",
+      "prev": "intro"
+    },
+    {
+      "t": 48.23690000000596,
+      "cue": "build",
+      "prev": ""
+    },
+    {
+      "t": 51.5925,
+      "cue": "",
+      "prev": "build"
+    },
+    {
+      "t": 52.88590000000596,
+      "cue": "success",
+      "prev": ""
+    },
+    {
+      "t": 55.8115,
+      "cue": "",
+      "prev": "success"
+    },
+    {
+      "t": 87.19220000000298,
+      "cue": "chapter2",
+      "prev": ""
+    },
+    {
+      "t": 92.748,
+      "cue": "",
+      "prev": "chapter2"
+    },
+    {
+      "t": 102.76180000001192,
+      "cue": "length",
+      "prev": ""
+    },
+    {
+      "t": 108.61760000000893,
+      "cue": "",
+      "prev": "length"
+    },
+    {
+      "t": 122.89910000000894,
+      "cue": "build",
+      "prev": ""
+    },
+    {
+      "t": 126.22490000000596,
+      "cue": "",
+      "prev": "build"
+    },
+    {
+      "t": 128.29780000001193,
+      "cue": "success",
+      "prev": ""
+    },
+    {
+      "t": 131.32490000000595,
+      "cue": "",
+      "prev": "success"
+    }
+  ],
+  "events": [
+    {
+      "id": "narrate:n1-hook",
+      "t": 4.042
+    },
+    {
+      "id": "press:replay",
+      "t": 5.487
+    },
+    {
+      "id": "press:help",
+      "t": 22.461
+    },
+    {
+      "id": "luma-done:intro",
+      "t": 31.573
+    },
+    {
+      "id": "narrate:n3-draw",
+      "t": 31.573
+    },
+    {
+      "id": "pinch",
+      "t": 32.852
+    },
+    {
+      "id": "loop-closed",
+      "t": 38.241
+    },
+    {
+      "id": "release",
+      "t": 46.321
+    },
+    {
+      "id": "luma-done:level1",
+      "t": 56.592
+    },
+    {
+      "id": "narrate:n4-solid-depth",
+      "t": 56.593
+    },
+    {
+      "id": "inspect-depth",
+      "t": 61.393
+    },
+    {
+      "id": "head-home",
+      "t": 70.682
+    },
+    {
+      "id": "narrate:n6-how",
+      "t": 70.682
+    },
+    {
+      "id": "press:how",
+      "t": 72.292
+    },
+    {
+      "id": "lean-how",
+      "t": 74.093
+    },
+    {
+      "id": "press:how",
+      "t": 86.223
+    },
+    {
+      "id": "press:next",
+      "t": 87.816
+    },
+    {
+      "id": "luma-done:chapter2",
+      "t": 93.519
+    },
+    {
+      "id": "narrate:n7-chapter2",
+      "t": 93.519
+    },
+    {
+      "id": "pinch",
+      "t": 94.853
+    },
+    {
+      "id": "loop-closed",
+      "t": 100.094
+    },
+    {
+      "id": "release",
+      "t": 100.933
+    },
+    {
+      "id": "luma-done:needs-user",
+      "t": 109.506
+    },
+    {
+      "id": "narrate:n8-repair",
+      "t": 109.506
+    },
+    {
+      "id": "pinch",
+      "t": 110.85
+    },
+    {
+      "id": "loop-closed",
+      "t": 116.122
+    },
+    {
+      "id": "release",
+      "t": 121.062
+    },
+    {
+      "id": "luma-done:level2",
+      "t": 132.036
+    },
+    {
+      "id": "narrate:n9-settings",
+      "t": 132.036
+    },
+    {
+      "id": "press:settings",
+      "t": 133.547
+    },
+    {
+      "id": "lean-settings",
+      "t": 135.278
+    },
+    {
+      "id": "press:contrast",
+      "t": 136.873
+    },
+    {
+      "id": "press:contrast",
+      "t": 140.354
+    },
+    {
+      "id": "press:settings",
+      "t": 146.382
+    },
+    {
+      "id": "narrate:n10-outro",
+      "t": 146.382
+    }
+  ],
+  "states": {
+    "help": {
+      "cue": "intro",
+      "now": 54164.5,
+      "phase": "onboarding"
+    },
+    "level1": {
+      "level": 1,
+      "phase": "level-complete",
+      "failures": [],
+      "now": 79197
+    },
+    "chapter2": {
+      "cue": "chapter2",
+      "now": 116141.89999999106,
+      "phase": "onboarding"
+    },
+    "short": {
+      "level": 2,
+      "phase": "needs-user",
+      "failures": [
+        "DISCONNECTED_SPAN"
+      ],
+      "now": 132078.89999999106
+    },
+    "level2": {
+      "level": 2,
+      "phase": "level-complete",
+      "failures": [],
+      "now": 154676.89999999106
+    }
+  },
+  "at": "2026-11-14T19:26:30.795Z"
+}

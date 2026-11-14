@@ -1,0 +1,2 @@
+// Waits for LUMA to start speaking, then for that line to finish.
+export default async function({frame}){await frame.waitForFunction(()=>!!window.solidLight.audioState().voice,null,{timeout:25000});const cue=await frame.evaluate(()=>window.solidLight.audioState().voice);await frame.waitForFunction(()=>!window.solidLight.audioState().voice,null,{timeout:20000});await frame.waitForTimeout(150);return frame.evaluate(cue=>({cue,now:performance.now(),phase:window.solidLight.state().phase}),cue);}

@@ -1,0 +1,150 @@
+{
+  "head": 3.5920000000000005,
+  "end": 165.132,
+  "length": 161.54,
+  "gameGain": 0.7,
+  "pad": 0.3,
+  "narration": [
+    {
+      "id": "n1-hook",
+      "start": 0.8,
+      "speechStart": 0.8,
+      "speechEnd": 16.747,
+      "audio": ".tmp/xr-voice-v4/n1-hook.wav",
+      "text": "What if your AI partner couldn't just do the work for you? In Solid Light: Co-Create, a seated, hands-first VR puzzle, you and an AI named Luma each own half of one shape. You draw the outline. Luma chooses the depth. Neither can finish alone.",
+      "criterion": [
+        "Innovation & Creativity",
+        "Polish & Presentation"
+      ]
+    },
+    {
+      "id": "n3-draw",
+      "start": 28.331,
+      "speechStart": 28.331,
+      "speechEnd": 41.415,
+      "audio": ".tmp/xr-voice-v4/n3-draw.wav",
+      "text": "The opening teaches itself: a gold cursor showed the gesture, and Luma just explained it out loud. Pinch, hold, loop around the ribbon, release. No controller, no wall of text.",
+      "criterion": [
+        "Experience Design",
+        "Technical Implementation"
+      ]
+    },
+    {
+      "id": "n4-solid-depth",
+      "start": 53.351,
+      "speechStart": 53.351,
+      "speechEnd": 64.352,
+      "audio": ".tmp/xr-voice-v4/n4-solid-depth.wav",
+      "text": "That amber solid is real geometry, and the traveler crosses only when its path truly holds. Turn your head right: Luma's panel is the true side silhouette. Depth you discover by looking.",
+      "criterion": [
+        "Technical Implementation",
+        "Innovation & Creativity"
+      ]
+    },
+    {
+      "id": "n6-how",
+      "start": 67.44,
+      "speechStart": 67.44,
+      "speechEnd": 78.653,
+      "audio": ".tmp/xr-voice-v4/n6-how.wav",
+      "text": "How Luma thinks keeps the AI honest. It's a local, deterministic planner, not a chatbot, and it shows how many depths it tested and why it chose this one.",
+      "criterion": [
+        "Innovation & Creativity",
+        "Technical Implementation"
+      ]
+    },
+    {
+      "id": "n7-chapter2",
+      "start": 90.277,
+      "speechStart": 90.277,
+      "speechEnd": 96.053,
+      "audio": ".tmp/xr-voice-v4/n7-chapter2.wav",
+      "text": "Chapter two turns this into a real collaboration. I loop around the short ribbon and let go.",
+      "criterion": [
+        "Experience Design"
+      ]
+    },
+    {
+      "id": "n8-repair",
+      "start": 106.264,
+      "speechStart": 106.264,
+      "speechEnd": 116.216,
+      "audio": ".tmp/xr-voice-v4/n8-repair.wav",
+      "text": "Luma marks the missing stretch in amber and hands it back, because only I can add length. Same gesture: I extend my outline to the far bank.",
+      "criterion": [
+        "Innovation & Creativity",
+        "Experience Design"
+      ]
+    },
+    {
+      "id": "n9-settings",
+      "start": 128.794,
+      "speechStart": 128.794,
+      "speechEnd": 138.084,
+      "audio": ".tmp/xr-voice-v4/n9-settings.wav",
+      "text": "Settings stays in one comfortable view: high contrast, reduced motion, sound, recenter, and a Sturdy or Efficient preference for Luma.",
+      "criterion": [
+        "Experience Design",
+        "Polish & Presentation"
+      ]
+    },
+    {
+      "id": "n10-outro",
+      "start": 143.14,
+      "speechStart": 143.14,
+      "speechEnd": 159.86,
+      "audio": ".tmp/xr-voice-v4/n10-outro.wav",
+      "text": "Four chapters, saved progress and workshop remixes bring you back. Built on the Immersive Web SDK, captured in its Quest 3 emulator with hand input; on-headset testing is next. Your outline, Luma's depth: one creation neither could make alone.",
+      "criterion": [
+        "Polish & Presentation",
+        "Technical Implementation",
+        "Experience Design"
+      ]
+    }
+  ],
+  "luma": [
+    {
+      "cue": "intro",
+      "start": 18.238,
+      "end": 27.201,
+      "logged": 18.286
+    },
+    {
+      "cue": "build",
+      "start": 44.639,
+      "end": 47.936,
+      "logged": 44.645
+    },
+    {
+      "cue": "success",
+      "start": 49.182,
+      "end": 52.201,
+      "logged": 49.294
+    },
+    {
+      "cue": "chapter2",
+      "start": 83.55,
+      "end": 89.076,
+      "logged": 83.6
+    },
+    {
+      "cue": "length",
+      "start": 99.028,
+      "end": 104.972,
+      "logged": 99.17
+    },
+    {
+      "cue": "build",
+      "start": 119.252,
+      "end": 122.549,
+      "logged": 119.307
+    },
+    {
+      "cue": "success",
+      "start": 124.564,
+      "end": 127.583,
+      "logged": 124.706
+    }
+  ],
+  "captions": 66
+}

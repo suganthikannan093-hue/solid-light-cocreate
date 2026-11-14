@@ -1,0 +1,44 @@
+{
+  "file": "docs/submission/recordings/solid-light-xr-demo-v4.mp4",
+  "seconds": 161.54,
+  "bytes": 7679156,
+  "sha256": "9dc907c6b3689212093b1ef51364738e0cd618eda8aa1c9a0622e92576f2fa87",
+  "realGameplay": true,
+  "generatedImagery": false,
+  "capture": "Official IWSDK IWER Quest 3 emulator, hand input, one continuous take (4.4 s start-up trimmed)",
+  "physicalQuest": false,
+  "narrator": "OpenAI gpt-4o-mini-tts voice marin (AI-generated), 8 clips, docs/submission/xr-narration-v4.json",
+  "lumaVoice": "App's bundled offline voice files, recorded in-app (7 lines)",
+  "captions": "docs/submission/solid-light-xr-demo-v4.srt (burned in; LUMA lines in amber)",
+  "script": "docs/submission/video-script-v4.md",
+  "resolution": "1280x720",
+  "codecs": "H.264 High 30 fps / AAC-LC 48 kHz stereo 192 kbps",
+  "rawCapture": "docs/submission/recordings/solid-light-xr-demo-v4-raw.webm",
+  "timeline": "docs/submission/xr-demo-v4-timeline.json",
+  "placement": "docs/submission/xr-demo-v4-render.json",
+  "verification": "docs/submission/xr-demo-v4-verification.json",
+  "frameCheck": "docs/submission/screenshots/xr-demo-v4-frames/",
+  "noOverlap": {
+    "windowsWithBothVoices": 0,
+    "minimumGapSeconds": 1.22,
+    "pass": true
+  },
+  "audio": {
+    "peakDbfs": -4.727264,
+    "truePeakDbfs": -4.7,
+    "integratedLufs": -17.3,
+    "clippedSamples": 0
+  },
+  "captionsVsAudio": {
+    "wordMatchRate": 0.985
+  },
+  "applicationSourceCommit": "5c84cd6 plus the XR modal/Replay/Preview/How-LUMA-repaint fixes in the same commit as this video",
+  "recordedAt": "2026-11-15",
+  "supersedes": [
+    {
+      "file": "docs/submission/recordings/solid-light-xr-demo-v3.mp4",
+      "seconds": 96.469,
+      "note": "reused v2 narration; Chapter 2 only; narrator could overlap LUMA"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+[
+  {
+    "id": "n1-hook",
+    "criterion": [
+      "Innovation & Creativity",
+      "Polish & Presentation"
+    ],
+    "text": "What if your AI partner couldn't just do the work for you? In Solid Light: Co-Create, a seated, hands-first VR puzzle, you and an AI named Luma each own half of one shape. You draw the outline. Luma chooses the depth. Neither can finish alone.",
+    "audio": ".tmp/xr-voice-v4/n1-hook.wav",
+    "audioSeconds": 16.1,
+    "playbackRate": 1
+  },
+  {
+    "id": "n3-draw",
+    "criterion": [
+      "Experience Design",
+      "Technical Implementation"
+    ],
+    "text": "The opening teaches itself: a gold cursor showed the gesture, and Luma just explained it out loud. Pinch, hold, loop around the ribbon, release. No controller, no wall of text.",
+    "audio": ".tmp/xr-voice-v4/n3-draw.wav",
+    "audioSeconds": 13.25,
+    "playbackRate": 1
+  },
+  {
+    "id": "n4-solid-depth",
+    "criterion": [
+      "Technical Implementation",
+      "Innovation & Creativity"
+    ],
+    "text": "That amber solid is real geometry, and the traveler crosses only when its path truly holds. Turn your head right: Luma's panel is the true side silhouette. Depth you discover by looking.",
+    "audio": ".tmp/xr-voice-v4/n4-solid-depth.wav",
+    "audioSeconds": 11.1,
+    "playbackRate": 1
+  },
+  {
+    "id": "n6-how",
+    "criterion": [
+      "Innovation & Creativity",
+      "Technical Implementation"
+    ],
+    "text": "How Luma thinks keeps the AI honest. It's a local, deterministic planner, not a chatbot, and it shows how many depths it tested and why it chose this one.",
+    "audio": ".tmp/xr-voice-v4/n6-how.wav",
+    "audioSeconds": 11.35,
+    "playbackRate": 1
+  },
+  {
+    "id": "n7-chapter2",
+    "criterion": [
+      "Experience Design"
+    ],
+    "text": "Chapter two turns this into a real collaboration. I loop around the short ribbon and let go.",
+    "audio": ".tmp/xr-voice-v4/n7-chapter2.wav",
+    "audioSeconds": 5.9,
+    "playbackRate": 1
+  },
+  {
+    "id": "n8-repair",
+    "criterion": [
+      "Innovation & Creativity",
+      "Experience Design"
+    ],
+    "text": "Luma marks the missing stretch in amber and hands it back, because only I can add length. Same gesture: I extend my outline to the far bank.",
+    "audio": ".tmp/xr-voice-v4/n8-repair.wav",
+    "audioSeconds": 10.1,
+    "playbackRate": 1
+  },
+  {
+    "id": "n9-settings",
+    "criterion": [
+      "Experience Design",
+      "Polish & Presentation"
+    ],
+    "text": "Settings stays in one comfortable view: high contrast, reduced motion, sound, recenter, and a Sturdy or Efficient preference for Luma.",
+    "audio": ".tmp/xr-voice-v4/n9-settings.wav",
+    "audioSeconds": 9.6,
+    "playbackRate": 1
+  },
+  {
+    "id": "n10-outro",
+    "criterion": [
+      "Polish & Presentation",
+      "Technical Implementation",
+      "Experience Design"
+    ],
+    "text": "Four chapters, saved progress and workshop remixes bring you back. Built on the Immersive Web SDK, captured in its Quest 3 emulator with hand input; on-headset testing is next. Your outline, Luma's depth: one creation neither could make alone.",
+    "audio": ".tmp/xr-voice-v4/n10-outro.wav",
+    "audioSeconds": 16.95,
+    "playbackRate": 1
+  }
+]

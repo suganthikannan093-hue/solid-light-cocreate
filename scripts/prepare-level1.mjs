@@ -1,0 +1,3 @@
+import {clickControl} from './ui-controls.mjs';
+// Fresh Level 1 from the desktop page; the click also unlocks WebAudio so LUMA's onboarding line plays (before capture).
+export default async function({frame}){const resume=frame.locator('#continue-screen');if(await resume.isVisible().catch(()=>false)){await resume.getByRole('button',{name:'New game',exact:true}).click();await frame.waitForTimeout(300);}await clickControl(frame,'Level 1');await frame.waitForTimeout(400);return frame.evaluate(()=>({phase:window.solidLight.state().phase,level:window.solidLight.state().level,audio:window.solidLight.audioState()}));}
